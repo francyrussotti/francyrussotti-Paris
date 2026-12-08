@@ -1,15 +1,5 @@
 [
   {
-    "data": "2026-09-11",
-    "fonti": {
-      "Greenhouse": 80,
-      "Lever": 8,
-      "Ashby": 196,
-      "SmartRecruiters": 1,
-      "Welcome to the Jungle": 49
-    }
-  },
-  {
     "data": "2026-09-12",
     "fonti": {
       "Greenhouse": 83,
@@ -941,6 +931,17 @@
       "SmartRecruiters": 3,
       "Welcome to the Jungle": 0,
       "Portfolio VC": 210
+    }
+  },
+  {
+    "data": "2026-12-08",
+    "fonti": {
+      "Greenhouse": 80,
+      "Lever": 78,
+      "Ashby": 308,
+      "SmartRecruiters": 3,
+      "Welcome to the Jungle": 0,
+      "Portfolio VC": 212
     }
   }
 ]
