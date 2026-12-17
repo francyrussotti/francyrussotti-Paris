@@ -23,6 +23,10 @@
     "errori": 10,
     "dal": "2026-11-07"
   },
+  "greenhouse:speechmatics": {
+    "errori": 1,
+    "dal": "2026-12-17"
+  },
   "lever:fresha": {
     "errori": 12,
     "dal": "2026-10-26"
