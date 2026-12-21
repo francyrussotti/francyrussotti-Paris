@@ -1,38 +1,38 @@
 {
   "ashby:browserbase": {
-    "errori": 9,
+    "errori": 10,
     "dal": "2026-11-17"
   },
   "ashby:tilt": {
-    "errori": 11,
+    "errori": 12,
     "dal": "2026-10-31"
   },
   "greenhouse:aiven36": {
-    "errori": 11,
+    "errori": 12,
     "dal": "2026-10-30"
   },
   "greenhouse:aninebing": {
-    "errori": 9,
+    "errori": 10,
     "dal": "2026-11-17"
   },
   "greenhouse:doctolib": {
-    "errori": 11,
+    "errori": 12,
     "dal": "2026-11-03"
   },
   "greenhouse:parloa": {
-    "errori": 10,
+    "errori": 11,
     "dal": "2026-11-07"
   },
   "greenhouse:speechmatics": {
-    "errori": 4,
+    "errori": 5,
     "dal": "2026-12-17"
   },
   "lever:fresha": {
-    "errori": 12,
+    "errori": 13,
     "dal": "2026-10-26"
   },
   "lever:quantiq": {
-    "errori": 9,
+    "errori": 10,
     "dal": "2026-11-11"
   }
 }
