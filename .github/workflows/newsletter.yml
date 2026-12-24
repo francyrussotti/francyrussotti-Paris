@@ -1,19 +1,14 @@
 name: 🗼 Paris Job Newsletter
 
 on:
-  schedule:
-    # Allineata alla newsletter Big 4 (francyrussotti/BIG4-Jobs-Newsletter).
-    # La pianificazione di GitHub NON è puntuale: parte con ore di ritardo (a
-    # ottobre 2026 il cron delle 07:00 UTC partiva tra le 11:20 e le 16:30 UTC).
-    # Per questo ci sono più orari di riserva: la prima run che parte invia,
-    # le successive vedono "ultimo_invio" = oggi in seen_jobs.json e si fermano.
-    # Anticipati di 15 minuti rispetto alla Big 4 (03:07/04:07/05:07) perché
-    # questa newsletter impiega ~15-20 minuti in più a girare.
-    # Orari in UTC (GitHub non gestisce l'ora legale):
-    #   02:52 UTC = 03:52 ora solare / 04:52 ora legale
-    - cron: "52 2 * * *"
-    - cron: "52 3 * * *"
-    - cron: "52 4 * * *"
+  # INVIO AUTOMATICO SPENTO il 24/12/2026, chiesto da Fra: la mail era un doppione di "Paris Calling"
+  # (aziende-target-jobs-newsletter), che legge le stesse fonti con il codice di questo repository.
+  # Non cancellare paris_job_newsletter.py né discovery.yml: Paris Calling li usa ogni giorno.
+  # Per riaccenderla, rimettere qui:
+  #   schedule:
+  #     - cron: "52 2 * * *"
+  #     - cron: "52 3 * * *"
+  #     - cron: "52 4 * * *"
   workflow_dispatch:
     inputs:
       forza:

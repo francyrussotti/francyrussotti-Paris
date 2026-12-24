@@ -1,5 +1,9 @@
 # Paris Job Newsletter
 
+> **Invio automatico spento il 24/12/2026.** Gli annunci arrivano con la mail Paris Calling
+> (`aziende-target-jobs-newsletter`), che ogni giorno usa il codice di raccolta e le aziende
+> scoperte da questo repository: `discovery.yml` resta attivo, non cancellare nulla.
+
 Scraper per annunci di lavoro a Parigi in inglese (senza francese richiesto),
 da fonti pubbliche: Greenhouse, Lever, Ashby, SmartRecruiters, Welcome to the Jungle
 e i job board pubblici dei fondi VC (portafogli di Accel, Balderton, Alven, XAnge, Sequoia…).
