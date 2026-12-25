@@ -1344,7 +1344,8 @@ def invia_email(html_body, testo_body, oggetto):
     except smtplib.SMTPAuthenticationError:
         print("❌ Errore autenticazione → rigenera App Password su myaccount.google.com")
     except Exception as e:
-        print(f"❌ Errore invio: {e}")
+        # log pubblici: il testo dell'eccezione può contenere indirizzi
+        print(f"❌ Errore invio: {type(e).__name__} {getattr(e, 'smtp_code', '')}".rstrip())
     return False
 
 # ============================================================
